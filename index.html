@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Demo OMR Viewer</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eeeeee;
+}
+
+/* HEADER */
+
+.header {
+    background: white;
+    text-align: center;
+    padding: 22px;
+    border-bottom: 1px solid #cccccc;
+}
+
+.header h1 {
+    color: #333333;
+    font-size: 28px;
+}
+
+.header p {
+    color: #777777;
+    margin-top: 5px;
+}
+
+/* DEMO WARNING */
+
+.demo-warning {
+    background: #b71c1c;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* BLUE BAR */
+
+.blue-bar {
+    background: #1268c4;
+    color: white;
+    text-align: center;
+    padding: 13px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+}
+
+/* TITLE */
+
+.title {
+    text-align: center;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* DETAILS TABLE */
+
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.details-table td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+}
+
+.label {
+    width: 25%;
+    background: #f2f2f2;
+    font-weight: bold;
+}
+
+/* OMR SECTION */
+
+.omr-title {
+    background: #1268c4;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.omr-container {
+    text-align: center;
+}
+
+.omr-container img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    border: 1px solid #bbbbbb;
+}
+
+/* FOOTER */
+
+.footer {
+    margin-top: 30px;
+    background: #eeeeee;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>OMR Answer Sheet Viewer</h1>
+
+    <p>Demo Examination Portal</p>
+
+</div>
+
+
+<div class="demo-warning">
+
+    DEMO WEBSITE — NOT AN OFFICIAL EXAMINATION RECORD
+
+</div>
+
+
+<div class="blue-bar">
+
+    Candidate OMR Answer Sheet
+
+</div>
+
+
+<div class="container">
+
+
+    <h2 class="title">
+        Candidate Details
+    </h2>
+
+
+    <table class="details-table">
+
+        <tr>
+
+            <td class="label">
+                Candidate Name
+            </td>
+
+            <td>
+                Konpal Kumar
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td class="label">
+                Father's Name
+            </td>
+
+            <td>
+                Sanjeet Kumar
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td class="label">
+                Mother's Name
+            </td>
+
+            <td>
+                Anupama Kumari Sinha
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td class="label">
+                Roll Number
+            </td>
+
+            <td>
+                2712215201
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td class="label">
+                Test Booklet Number
+            </td>
+
+            <td>
+                266299585
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td class="label">
+                Test Booklet Code
+            </td>
+
+            <td>
+                50
+            </td>
+
+        </tr>
+
+    </table>
+
+
+
+    <div class="omr-title">
+
+        Scanned OMR Answer Sheet
+
+    </div>
+
+
+    <div class="omr-container">
+
+        <img src="omr.png"
+             alt="Uploaded Demo OMR Answer Sheet">
+
+    </div>
+
+
+
+    <div class="footer">
+
+        This page is created only for demonstration and educational purposes.
+        It is not associated with NTA, NEET, NIC, or any official examination authority.
+
+    </div>
+
+
+</div>
+
+
+</body>
+</html>
